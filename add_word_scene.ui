@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+	background-color: #DCDCDC;
+}</string>
+  </property>
+  <widget class="QLineEdit" name="wordEntry">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>20</y>
+     <width>291</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #C7E3C9;
+    color: #1E1E1E;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #2B2B2B;
+    border-radius: 18px;
+    font-family: &quot;Arial&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="placeholderText">
+    <string notr="true">Word...</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="addWord">
+   <property name="geometry">
+    <rect>
+     <x>130</x>
+     <y>240</y>
+     <width>111</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #EDE7AE;
+    color: #1E1E1E;
+    font-size: 17px;
+    font-weight: bold;
+    border: 1px solid #2B2B2B;
+    border-radius: 15px;
+    font-family: &quot;Arial&quot;;
+}
+QPushButton:pressed {
+    padding-top: 2px;
+    padding-left: 2px;
+}
+QPushButton:hover {
+    background-color: #E3DB8F;
+}</string>
+   </property>
+   <property name="text">
+    <string>Add word</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="meaningEntry">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>70</y>
+     <width>291</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #C7E3C9;
+    color: #1E1E1E;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #2B2B2B;
+    border-radius: 18px;
+    font-family: &quot;Arial&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="placeholderText">
+    <string notr="true">meaning....</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="exampleEntry">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>120</y>
+     <width>291</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    background-color: #C7E3C9;
+    color: #1E1E1E;
+    padding: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    border: 1px solid #2B2B2B;
+    border-radius: 18px;
+    font-family: &quot;Arial&quot;;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="placeholderText">
+    <string notr="true">example...</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
