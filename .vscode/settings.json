@@ -1,0 +1,23 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    
+    // ====== تنظیمات مسیر پایتون ======
+    "python.defaultInterpreterPath": "C:\\Users\\Air\\AppData\\Local\\Python\\bin\\python.exe",
+    
+    // ====== تنظیمات Code Runner ======
+    "code-runner.executorMap": {
+        "python": "C:\\Users\\Air\\AppData\\Local\\Python\\bin\\python.exe -u $fullFileName"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.ignoreSelection": true,
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.showExecutionMessage": false,
+    
+    // ====== تنظیمات ترمینال ======
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\Users\\Air\\AppData\\Local\\Python\\bin;C:\\Users\\Air\\AppData\\Local\\Python\\Scripts;${env:PATH}"
+    }
+}
