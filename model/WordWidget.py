@@ -1,5 +1,5 @@
 from PySide6.QtWidgets import QWidget
-from ui_word_widget import Ui_Form
+from view.ui_word_widget import Ui_Form
 from PySide6.QtCore import Signal
 
 class WordItem(QWidget):

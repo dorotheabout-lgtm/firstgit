@@ -17,4 +17,4 @@ backend = subprocess.Popen(
 
 time.sleep(2)
 
-import MainWindow
+import model.MainWindow as MainWindow

@@ -1,5 +1,5 @@
 from PySide6.QtWidgets import QWidget
-from ui_edit_widget import Ui_Form
+from view.ui_edit_widget import Ui_Form
 import httpx
 
 class EditWordPage(QWidget):
@@ -30,7 +30,7 @@ class EditWordPage(QWidget):
         example = self.ui.exampleEntry.text()
 
         response = httpx.patch(f"http://127.0.0.1:8000/words/{self.wordId}",
-                                         json= {"word": word, "meaning": meaning, "example" : example})
+                                json= {"word": word, "meaning": meaning, "example" : example})
 
         self.mainWindow.ui.stackedWidget.removeWidget(self)
         self.mainWindow.show_home_page()

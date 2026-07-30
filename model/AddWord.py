@@ -1,5 +1,5 @@
 from PySide6.QtWidgets import QWidget
-from ui_add_word_scene import Ui_Form
+from view.ui_add_word_scene import Ui_Form
 import httpx
 
 class AddWordPage(QWidget):

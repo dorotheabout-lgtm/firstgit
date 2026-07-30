@@ -2,9 +2,9 @@ import sys
 import httpx
 from PySide6.QtWidgets import QApplication, QMainWindow, QListWidgetItem
 from PySide6.QtCore import QSize, Signal
-from ui_main_scene import Ui_MainWindow
-import AddWord, EditWord
-from WordWidget import WordItem
+from view.ui_main_scene import Ui_MainWindow
+import model.AddWord as AddWord, model.EditWord as EditWord
+from model.WordWidget import WordItem
 
 class MainWindow(QMainWindow):
 
